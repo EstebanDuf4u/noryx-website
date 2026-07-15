@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Noryx">
+  <defs>
+    <linearGradient id="a" x1="4" x2="60" y1="8" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6ca7ff"/>
+      <stop offset=".48" stop-color="#376cff"/>
+      <stop offset="1" stop-color="#1237c9"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#a)" d="M8 9h12l25 29V9h11v46H45L20 26v29H8z"/>
+  <path fill="#71adff" opacity=".9" d="M20 9h9l27 31v15h-2z"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 700" role="img" aria-label="Ordinateur portable Noryx">
+  <defs>
+    <linearGradient id="screen" x1="255" x2="970" y1="110" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071429"/>
+      <stop offset=".58" stop-color="#020814"/>
+      <stop offset="1" stop-color="#081326"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="170" x2="1000" y1="492" y2="598" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#627083"/>
+      <stop offset=".28" stop-color="#202b3a"/>
+      <stop offset=".72" stop-color="#0f1723"/>
+      <stop offset="1" stop-color="#6c7789"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="250" x2="1110" y1="380" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#02154c" stop-opacity="0"/>
+      <stop offset=".26" stop-color="#164dff"/>
+      <stop offset=".54" stop-color="#08c7ff"/>
+      <stop offset=".78" stop-color="#174cff"/>
+      <stop offset="1" stop-color="#02154c" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path fill="#070d17" d="M135 615c142-88 252-137 408-124 173 14 232-57 368-34 84 14 146 56 181 102v83H135z" opacity=".9"/>
+  <g transform="rotate(-7 665 300)">
+    <rect x="390" y="58" width="486" height="366" rx="24" fill="#8792a4"/>
+    <rect x="398" y="66" width="470" height="350" rx="19" fill="#050812"/>
+    <rect x="414" y="84" width="438" height="306" rx="10" fill="url(#screen)"/>
+    <path fill="#02040a" d="M588 71h104c7 0 12 4 12 9v10H576V80c0-5 5-9 12-9z" opacity=".9"/>
+    <path fill="#14233a" d="M406 394h454v21H406z"/>
+    <path fill="#4e5a6d" d="M292 437h632l110 68c10 6 7 20-5 22l-755 37c-34 2-55-22-31-36z"/>
+    <path fill="url(#edge)" d="M292 437h632l95 59c6 4 4 13-3 14l-738 36c-20 1-32-13-17-22z"/>
+    <path fill="#050a13" d="M437 460h322l55 32-431 17z" opacity=".78"/>
+    <path fill="#7b8798" d="M276 547l735-37c-3 10-11 16-24 17l-704 35c-20 1-34-5-42-15z" opacity=".42"/>
+  </g>
+  <g filter="url(#glow)" opacity=".96">
+    <path fill="none" stroke="url(#blue)" stroke-width="5" d="M295 384c111-58 187-58 309-6 129 55 224 48 342-54 46-40 95-61 156-56"/>
+    <path fill="none" stroke="#1f66ff" stroke-opacity=".65" stroke-width="2" d="M275 355c135-35 226-13 344 45 126 63 229 48 344-61 50-47 94-68 142-76"/>
+    <path fill="none" stroke="#13c8ff" stroke-opacity=".75" stroke-width="3" d="M338 410c98-35 181-28 299 17 118 45 211 17 327-69 61-45 99-57 146-47"/>
+    <path fill="none" stroke="#174cff" stroke-opacity=".5" stroke-width="2" d="M233 405c125-76 233-84 386-9 125 62 215 44 328-28 52-33 111-50 171-42"/>
+  </g>
+  <g transform="translate(546 200)">
+    <path fill="#376cff" d="M0 0h34l70 80V0h32v126h-31L34 46v80H0z"/>
+    <path fill="#74acff" opacity=".9" d="M34 0h25l77 88v38h-6z"/>
+    <text x="165" y="86" fill="#f7f9ff" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="800" font-style="italic">noryx</text>
+    <text x="153" y="133" fill="#d9e2f7" font-family="Inter, Arial, sans-serif" font-size="20" font-style="italic">Des solutions IT, pensées pour vous.</text>
+  </g>
+</svg>
